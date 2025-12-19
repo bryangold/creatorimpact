@@ -1,0 +1,9 @@
+
+{
+  "name": "Creator Impact",
+  "description": "A high-performance ROI reporting dashboard for creators to demonstrate value and campaign impact to brand partners using AI-driven sentiment analysis and comparative benchmarks.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
